@@ -124,14 +124,14 @@
 
 ## ⬇️ 설치
 
-1. **[최신 버전 페이지](https://github.com/BaeYam/maple-boss-tracker-releases/releases/latest)**에서 `MapleBossTracker-Setup-x.x.x.exe`를 받습니다.
+1. <b>[최신 버전 페이지](https://github.com/BaeYam/maple-boss-tracker-releases/releases/latest)</b>에서 `MapleBossTracker-Setup-x.x.x.exe`를 받습니다.
 2. 파일을 실행하면 자동으로 설치되고 바로 켜집니다. 관리자 권한은 필요 없습니다.
 
 > [!IMPORTANT]
 > **"Windows의 PC 보호" 경고가 뜰 수 있습니다.** 코드 서명이 없는 개인 제작 앱이기 때문입니다.
 > 이 저장소에서 받은 파일이 맞는지 확인한 뒤 **추가 정보 → 실행**을 누르세요.
 
-**업데이트는 자동입니다.** 앱을 켤 때 새 버전을 확인해 받아 두고, 상단의 **[지금 재시작]**을 누르면 적용됩니다.
+**업데이트는 자동입니다.** 앱을 켤 때 새 버전을 확인해 받아 두고, 상단의 <b>[지금 재시작]</b>을 누르면 적용됩니다.
 
 ## 🔑 처음 설정
 
@@ -151,6 +151,6 @@ API 키 없이도 보스 수익 계산, 사냥 기록, 버닝 기록을 쓸 수 
 
 ## 💬 문의
 
-버그와 의견은 **[Issues](https://github.com/BaeYam/maple-boss-tracker-releases/issues)**에 남겨 주세요. 앱 버전과 화면 사진이 있으면 원인을 찾기 쉽습니다.
+버그와 의견은 <b>[Issues](https://github.com/BaeYam/maple-boss-tracker-releases/issues)</b>에 남겨 주세요. 앱 버전과 화면 사진이 있으면 원인을 찾기 쉽습니다.
 
 <sub>이 저장소는 설치 파일 배포용이며 소스 코드는 비공개입니다. 넥슨과 관련 없는 개인 제작 앱입니다. MapleStory의 이름과 이미지에 대한 권리는 NEXON에 있습니다.</sub>
